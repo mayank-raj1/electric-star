@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Electric Star - Finger Drumming Pad (WIP)
 
-## Getting Started
+Electric Star is a high-performance, mobile-first finger drumming pad web application built with Next.js, Framer Motion, and Tailwind CSS.
 
-First, run the development server:
+> ⚠️ **Status**: Work in Progress (WIP). This project is actively being iterated on.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Features
+- **16-Pad Grid**: A 4x4 interactive drum pad layout optimized for touch.
+- **Micro-Animations**: Uses `framer-motion` for zero-latency visual feedback that feels native and responsive.
+- **Web Audio API Engine**: Processes raw audio buffers to achieve instant playback without the standard HTML5 `<audio>` tag lag.
+- **Firebase Audio Assigner (WIP)**: Assign pads dynamically with user-uploaded `.wav` or `.mp3` files through Firebase storage.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Stack
+- Framework: Next.js (App Router)
+- Language: TypeScript 
+- Animations: Framer Motion
+- UI/Styling: Tailwind CSS
+- Storage: Firebase
+- Icons: Lucide React
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Running locally
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
+3. Open `http://localhost:3000` in your browser. Toggle the developer console and set device mode to a mobile phone dimensions (like 375x667) for the intended experience.
